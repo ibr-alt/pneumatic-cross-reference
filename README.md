@@ -123,9 +123,11 @@ matches = [row for row in rows if row["brand"] == "SMC"]
 | SMC | `CXSM25-45` | [CXSM-25-45](https://corneta.tech/pnevmocilindr-cxsm/cxsm-25-45/) | 25 × 45 |
 | SMC | `CXSM25-75` | [CXSM-25-75](https://corneta.tech/pnevmocilindr-cxsm/cxsm-25-75/) | 25 × 75 |
 
-## Earlier exports and reference pages
+## Per-brand export and reference pages
 
-The [historical per-brand CSV files](data/) were exported on 1 November 2026. They have a different schema and were **not revalidated under the checks above**. Their old `drop_in` and `near` labels should not be treated as current replacement certification. Use `checked/2026-11-16.csv` for the checked sample described here.
+The [per-brand CSV export](data/) contains **181,166 source rows in 42 files** as of 1 December 2026. A single query selected rows from `wp_cv2_analog_index` with `verified=1 AND uroven<>'poisk'`. The export preserves one row per source record, so identical projections can appear. The five original columns are `brand`, `alien_code`, `waalpc_code`, `level`, and `page_url`. When a matching part-number page was found in the public sitemap, its URL is included.
+
+The legacy labels `drop_in` and `near` correspond to `polnoe` and `kletka` in the source. Check the manufacturer drawings before using any replacement. The remaining source labels are `seriya` (series-level relationship), `kod` (code-level relationship), `self` (catalog identity or alias), and `snyato` (withdrawn relationship, retained as such in this export). The series, identity and withdrawn records are unsuitable for automated replacement selection. The separately checked file above uses the catalog and dimension checks described in this README.
 
 Existing reference pages: [GitHub Pages](https://ibr-alt.github.io/pneumatic-cross-reference/), [16 November](kody-2026-11-16.md), [8 November](kody-2026-11-08.md), [2 November](kody-2026-11-02.md).
 
@@ -137,4 +139,4 @@ Reuse is permitted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0
 
 ## Кратко по-русски
 
-Проверенный срез: **61 пара, 4 марки, 59 страниц типоразмеров**, дата 16.11.2026. Чужой код ведёт к кандидату WAALPC с указанными диаметром и ходом. Это не гарантия полной взаимозаменяемости. Источник один — ядро `wp_cv2_analog_index`; срез не заменяет его. Проверены точная пара в фактчеке, ядро, существующий SKU, оси и живой адрес. Старые файлы `data/` не проходили эту повторную проверку. Лицензия CC BY 4.0, издатель — corneta.tech.
+Проверенный срез: **61 пара, 4 марки, 59 страниц типоразмеров**, дата 16.11.2026. Чужой код ведёт к кандидату WAALPC с указанными диаметром и ходом. Это не гарантия полной взаимозаменяемости. Источник один — ядро `wp_cv2_analog_index`; срез не заменяет его. Проверены точная пара в фактчеке, ядро, существующий SKU, оси и живой адрес. В `data/` опубликован срез ядра от 01.12.2026. Он содержит 181 166 строк в 42 файлах. Уровни `self`, `seriya` и `snyato` показывают собственные коды и псевдонимы, связь на уровне серии и снятые соответствия соответственно. Лицензия CC BY 4.0, издатель — corneta.tech.
