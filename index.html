@@ -25,6 +25,10 @@
     a { color: #12645a; text-decoration-thickness: 1px; text-underline-offset: 4px; }
     a:hover { color: #082f2a; }
     a:focus-visible { outline: 3px solid #ce8d16; outline-offset: 5px; border-radius: 2px; }
+    h2 { margin: 0 0 12px; font-size: 23px; }
+    .brands { margin-bottom: 36px; }
+    .brands ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .brands a { display: block; padding: 12px 15px; background: #fff; border: 1px solid #d7e2e5; border-radius: 8px; font-weight: 650; }
     footer { margin-top: 24px; color: #4a606c; font-size: 13px; }
     @media (max-width: 520px) { main { margin: 32px auto; padding: 0 16px; } th, td { padding: 16px 12px; } caption { padding: 16px 12px; } td { width: 110px; } a { overflow-wrap: anywhere; } }
   </style>
@@ -32,6 +36,21 @@
 <body>
 <main>
   <header><p class="brand">CORNETA</p><h1>Страницы по коду</h1><p class="intro">Карточки каталога и страницы подбора.</p></header>
+  <section class="brands" aria-labelledby="marki">
+    <h2 id="marki">Коды по маркам</h2>
+    <ul>
+      <li><a href="kody-festo.html">Festo</a></li>
+      <li><a href="kody-smc.html">SMC</a></li>
+      <li><a href="kody-airtac.html">AirTAC</a></li>
+      <li><a href="kody-camozzi.html">Camozzi</a></li>
+      <li><a href="kody-norgren.html">Norgren</a></li>
+      <li><a href="kody-metalwork.html">Metal Work</a></li>
+      <li><a href="kody-aventics.html">Aventics</a></li>
+      <li><a href="kody-parker.html">Parker</a></li>
+    </ul>
+  </section>
+  <section aria-labelledby="links">
+    <h2 id="links">Подбор по коду</h2>
   <div class="sheet"><table><caption>6 страниц</caption><thead><tr><th scope="col">Код</th><th scope="col">Раздел</th></tr></thead><tbody>
 <tr><th scope="row"><a href="https://corneta.tech/pnevmocilindr-adngf/adngf-16-10-p-a/">ADNGF-16-10-P-A</a></th><td>Карточка артикула</td></tr>
 <tr><th scope="row"><a href="https://corneta.tech/pnevmocilindr-cp95/cp95-40-350/">CP95-40-350</a></th><td>Карточка артикула</td></tr>
@@ -40,7 +59,8 @@
 <tr><th scope="row"><a href="https://corneta.tech/pnevmocilindr-cp95/cp95-80-100/">CP95-80-100</a></th><td>Карточка артикула</td></tr>
 <tr><th scope="row"><a href="https://corneta.tech/pnevmozahvat-hfk/hfkn-25/">HFKN-25</a></th><td>Карточка артикула</td></tr>
   </tbody></table></div>
-  <footer>Обновлено 16.11.2026</footer>
+  </section>
+  <footer>Обновлено 03.12.2026</footer>
 </main>
 </body>
 </html>
